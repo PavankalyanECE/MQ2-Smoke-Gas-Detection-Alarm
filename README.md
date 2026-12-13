@@ -22,6 +22,16 @@ The project is also simulated using **Tinkercad Circuits** for virtual testing a
 
 ---
 
+## 🌟 Featured On FIXXEM
+
+This project was featured in FIXXEM's community builds section.
+
+🔗 [Build a Gas Leakage Alarm with an MQ-2 Sensor and an Uno R3](https://fixxem.com/guides/gas-leakage-detector-with-mq-2#community-build)
+
+Thanks to the FIXXEM team for featuring and supporting this project!
+
+---
+
 ## 📸 Project Images
 
 ### 🔧 Hardware Implementation
